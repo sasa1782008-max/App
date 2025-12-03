@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>طيور الهدى — كاشير</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="mode-screen">
+    <h2>اختر وضع التشغيل</h2>
+    <button id="managerMode">وضع المدير</button>
+    <button id="cashierMode">وضع الكاشير</button>
+  </div>
+
+  <div id="loginScreen" class="hidden">
+    <h3>ادخل كلمة السر</h3>
+    <input id="passwordInput" type="password" />
+    <button id="loginBtn">دخول</button>
+  </div>
+
+  <div id="app" class="hidden">
+    <header class="topbar">
+      <h1>طيور الهدى — كاشير</h1>
+      <div>
+        <span id="currentMode"></span>
+        <button id="openSettings">الإعدادات</button>
+      </div>
+    </header>
+
+    <main>
+      <h2>التطبيق جاهز — ابدأ بإضافة الكود الخاص بالفواتير هنا لاحقاً</h2>
+    </main>
+
+    <div id="settingsPanel" class="hidden settings">
+      <h3>إعدادات كلمات السر</h3>
+      <label>كلمة سر المدير:</label>
+      <input id="managerPass" type="password" />
+      <label>كلمة سر الكاشير:</label>
+      <input id="cashierPass" type="password" />
+      <button id="savePasswords">حفظ</button>
+      <button id="closeSettings">إغلاق</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
